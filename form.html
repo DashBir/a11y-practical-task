@@ -9,6 +9,7 @@
   <title>Create Account | ACME Fashion House</title>
 </head>
 <body>
+<header>
 <div class="navbar navbar-topbar navbar-expand-xl navbar-light bg-light">
   <div class="container">
     <!-- Promo -->
@@ -16,22 +17,22 @@
       <div id="skiplink">
         <a href="#content">Skip to Main Content</a>
       </div>
-      <i class="fe fe-truck mr-2"></i> <span class="heading-xxxs">Free shipping worldwide</span>
+      <i class="fe fe-truck mr-2" aria-hidden="true"></i> <span class="heading-xxxs">Free shipping worldwide</span>
     </div>
   </div>
 </div>
 
 <!-- NAVBAR -->
-<header class="navbar navbar-expand-lg navbar-light bg-white">
+<div class="navbar navbar-expand-lg navbar-light bg-white">
   <div class="container">
     <!-- Brand -->
     <h1 class="sr-hidden">ACME Fashion House</h1>
-    <a class="navbar-brand" href="#">
-      <img src="./assets/img/site/logo.png" width="209" height="81">
+    <a class="navbar-brand" href="#" aria-label="ACME Fashion House home page">
+      <img src="./assets/img/site/logo.png" alt="ACME Fashion House" width="209" height="81">
     </a>
 
     <!-- Collapse -->
-    <div class="collapse navbar-collapse" id="navbarCollapse">
+    <nav class="collapse navbar-collapse" id="navbarCollapse" aria-label="Main">
       <!-- Nav -->
       <ul class="navbar-nav mx-auto">
         <li class="nav-item dropdown">
@@ -62,31 +63,31 @@
       <!-- Nav -->
       <ul class="navbar-nav flex-row">
         <li class="nav-item">
-          <a class="nav-link" href="#">
-            <i class="fe fe-search"></i>
+          <a class="nav-link" href="#" aria-label="Search">
+            <i class="fe fe-search" aria-hidden="true"></i>
           </a>
         </li>
         <li class="nav-item ml-lg-n4">
-          <a class="nav-link" href="#">
-            <i class="fe fe-user"></i>
+          <a class="nav-link" href="#" aria-label="My account">
+            <i class="fe fe-user" aria-hidden="true"></i>
           </a>
         </li>
         <li class="nav-item ml-lg-n4">
-          <a class="nav-link" href="#">
-            <i class="fe fe-heart"></i>
+          <a class="nav-link" href="#" aria-label="Wishlist">
+            <i class="fe fe-heart" aria-hidden="true"></i>
           </a>
         </li>
         <li class="nav-item ml-lg-n4">
-          <a class="nav-link" href="#">
+          <a class="nav-link" href="#" aria-label="Shopping cart, 2 items">
 								<span data-cart-items="2">
-									<i class="fe fe-shopping-cart"></i>
+									<i class="fe fe-shopping-cart" aria-hidden="true"></i>
 								</span>
           </a>
         </li>
       </ul>
-    </div>
+    </nav>
   </div>
-</header>
+</div>
 
 <!-- PROMO -->
 <div class="py-3 bg-dark bg-pattern mb-4 promo">
@@ -105,6 +106,8 @@
 </div>
 
 
+
+</header>
 
 <main>
 
@@ -202,7 +205,7 @@
           <form class="mb-11">
             <div class="form-row align-items-start">
               <div class="col">
-                <input type="email" class="form-control form-control-gray-700 form-control-lg" placeholder="Enter Email *">
+                <input type="email" aria-label="Email address" autocomplete="email" required class="form-control form-control-gray-700 form-control-lg" placeholder="Enter Email *">
               </div>
               <div class="col-auto">
                 <button type="submit" class="btn btn-gray-500 btn-lg">Subscribe</button>
@@ -214,7 +217,7 @@
       <div class="row">
         <div class="col-12 col-md-3">
           <!-- Heading -->
-          <img src="./assets/img/site/logobw.png" width="205" height="81">
+          <img src="./assets/img/site/logobw.png" alt="ACME Fashion House" width="205" height="81">
         </div>
         <div class="col-6 col-sm">
 
@@ -277,12 +280,12 @@
           <div class="col-auto">
 
             <!-- Payment methods -->
-            <img class="footer-payment" src="./assets/img/payment/mastercard.svg" >
-            <img class="footer-payment" src="./assets/img/payment/visa.svg" >
-            <img class="footer-payment" src="./assets/img/payment/amex.svg" >
-            <img class="footer-payment" src="./assets/img/payment/paypal.svg" >
-            <img class="footer-payment" src="./assets/img/payment/maestro.svg" >
-            <img class="footer-payment" src="./assets/img/payment/klarna.svg" >
+            <img class="footer-payment" src="./assets/img/payment/mastercard.svg" alt="Mastercard" >
+            <img class="footer-payment" src="./assets/img/payment/visa.svg" alt="Visa" >
+            <img class="footer-payment" src="./assets/img/payment/amex.svg" alt="American Express" >
+            <img class="footer-payment" src="./assets/img/payment/paypal.svg" alt="PayPal" >
+            <img class="footer-payment" src="./assets/img/payment/maestro.svg" alt="Maestro" >
+            <img class="footer-payment" src="./assets/img/payment/klarna.svg" alt="Klarna" >
 
           </div>
         </div>
