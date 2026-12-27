@@ -9,6 +9,7 @@
     <title>Women's, Men's and Kids' Clothing | ACME Fashion House</title>
 </head>
 <body>
+<header>
 <div class="navbar navbar-topbar navbar-expand-xl navbar-light bg-light">
     <div class="container">
         <!-- Promo -->
@@ -32,7 +33,7 @@
         </a>
 
         <!-- Collapse -->
-        <div class="collapse navbar-collapse" id="navbarCollapse">
+        <nav class="collapse navbar-collapse" id="navbarCollapse" aria-label="Main">
             <!-- Nav -->
             <ul class="navbar-nav mx-auto">
                 <li class="nav-item dropdown">
@@ -85,7 +86,7 @@
                     </a>
                 </li>
             </ul>
-        </div>
+        </nav>
     </div>
 </div>
 
@@ -105,8 +106,11 @@
     </div>
 </div>
 
+</header>
+
+<main id="content">
 <!-- CATEGORIES -->
-<div id="content">
+<div>
     <div class="row no-gutters d-block d-lg-flex">
 
         <!-- Item -->
@@ -1155,8 +1159,10 @@
     </div>
 </div>
 
+</main>
+
 <!-- FOOTER -->
-<div class="bg-dark bg-cover footer">
+<footer class="bg-dark bg-cover footer">
     <div class="py-12 border-bottom border-gray-700">
         <div class="container">
             <div class="row justify-content-center">
@@ -1258,6 +1264,6 @@
                 </div>
             </div>
         </div>
-    </div>
+    </footer>
 </body>
 </html>
