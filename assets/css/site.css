@@ -180,3 +180,12 @@ input:focus, select:focus
 {
 	border:2px solid red !important;
 }
+
+/* Product names are h3 headings but keep the size of body text */
+.product-title
+{
+	margin-bottom:0;
+	font-size:1rem;
+	font-weight:500;
+	line-height:1.5;
+}
