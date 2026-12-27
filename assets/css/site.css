@@ -189,3 +189,68 @@ input:focus, select:focus
 	font-weight:500;
 	line-height:1.5;
 }
+
+/* Accessible colours: brand coral #ff6f61 has 2.72:1 on white, #c7382a has 5.21:1 */
+a, .btn-link, .nav-link.active, .nav-link.active:hover, .nav-link.active:focus, .nav-link:hover,
+.navbar-light .navbar-nav .nav-link:hover, .navbar-light .navbar-nav .nav-link:focus
+{
+	color:#c7382a;
+}
+
+a:hover
+{
+	color:#a12b1f;
+}
+
+.text-primary
+{
+	color:#c7382a !important;
+}
+
+.nav-link.active::before
+{
+	border-color:#c7382a;
+}
+
+.btn-primary, .card-circle, [data-cart-items]::before
+{
+	background-color:#c7382a;
+	border-color:#c7382a;
+}
+
+.btn-primary:hover, .btn-primary:focus, .btn-white-primary:hover, .btn-white-primary:focus
+{
+	background-color:#a12b1f;
+	border-color:#a12b1f;
+}
+
+.text-gray-350, .text-gray-400
+{
+	color:#6b6b6b !important;
+}
+
+/* White text over photos stays readable on any photo */
+.card-img-overlay.bg-dark-40
+{
+	background-color:rgba(31, 31, 31, .7) !important;
+}
+
+/* Links inside text are not marked by colour alone */
+main p a
+{
+	text-decoration:underline;
+}
+
+/* The theme removes the outline, so keyboard focus was invisible */
+a:focus-visible, button:focus-visible
+{
+	outline:3px solid #1f1f1f !important;
+	outline-offset:2px;
+	box-shadow:0 0 0 2px #fff !important;
+}
+
+.footer a:focus-visible, .footer button:focus-visible
+{
+	outline-color:#fff !important;
+	box-shadow:none !important;
+}
