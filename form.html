@@ -119,12 +119,14 @@
             Become an ACME privilege member and get access to exclusive early season fashion
           </p>
 
-          <div class="border">
+          <form class="border">
 
-            <label for="title">Title</label>
+            <p>Fields marked with <span class="required">*</span> are required.</p>
+
+            <label for="title">Title <span class="required" aria-hidden="true">*</span></label>
             <div class="form-group">
-              <select class="custom-select" id="title" autocomplete="honorific-prefix">
-                <option value="? string: ?"></option>
+              <select class="custom-select" id="title" required autocomplete="honorific-prefix">
+                <option value="">Select a title</option>
                 <option value="Mr">Mr</option>
                 <option value="Mrs">Mrs</option>
                 <option value="Miss">Miss</option>
@@ -138,19 +140,19 @@
               </select>
             </div>
 
-            <label for="first">First Name</label>
+            <label for="first">First Name <span class="required" aria-hidden="true">*</span></label>
             <div class="form-group">
-              <input type="text" id="first" class="form-control" autocomplete="given-name">
+              <input type="text" id="first" required class="form-control" autocomplete="given-name">
             </div>
 
-            <label for="last">Last Name</label>
+            <label for="last">Last Name <span class="required" aria-hidden="true">*</span></label>
             <div class="form-group">
-              <input type="text" id="last" class="form-control" autocomplete="family-name" maxlength="40">
+              <input type="text" id="last" required class="form-control" autocomplete="family-name" maxlength="40">
             </div>
 
-            <label for="email">Email Address</label>
+            <label for="email">Email Address <span class="required" aria-hidden="true">*</span></label>
             <div class="form-group">
-              <input type="email" id="email" class="form-control" autocomplete="email">
+              <input type="email" id="email" required class="form-control" autocomplete="email">
             </div>
 
             <div class="custom-control custom-checkbox form-group">
@@ -181,7 +183,7 @@
             <p>You are also agreeing to cookies being used in line with our <a href="#">Cookie Policy</a> Details on how to disable cookies are set out in the same policy.</p>
 
             <button type="submit" class="btn btn-primary">Create Account</button>
-          </div>
+          </form>
         </div>
       </div>
     </div>
